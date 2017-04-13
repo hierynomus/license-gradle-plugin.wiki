@@ -8,7 +8,7 @@ The License task has been split up into 2 tasks, in order to make the distinctio
 
 The `License` task itself is still usable but is considered deprecated in favour of the above two.
 
-== Licence Plugin
+== License Plugin
 The license plugin has been split up into 3 different plugins. The main reason is that each of these is now more focused and you can configure them independently so that you only get the functionality you want.
 
 === com.github.hierynomus.license-base
@@ -24,3 +24,5 @@ If you apply this plugin, it will:
 - apply the `com.github.hierynomus.license-report` plugin
 - hook up all the configured `LicenseCheck` tasks to a single `licenseCheck` task, that will be added to the task dependencies of the `check` lifecycle task. It will also hook up all the `LicenseFormat` tasks to a single `licenseFormat` task.
 
+== license Extension
+The `sourceSets` property of the LicenseExtension is now unused and will be removed in a future version.

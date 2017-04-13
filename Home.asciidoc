@@ -1,0 +1,6 @@
+= Gradle License Plugin Documentation
+
+== Upgrade Notes
+If you're upgrading from a previous version, please read the upgrade notes to see what's changed.
+
+- Upgrading to upgrade-to-0.14.0[v0.14.0]
